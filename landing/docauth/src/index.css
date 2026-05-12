@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Orbitron:wght@400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-h1: "Orbitron", sans-serif;
+  --font-h2: "Orbitron", sans-serif;
+  --font-body-md: "DM Sans", sans-serif;
+  --font-body-lg: "DM Sans", sans-serif;
+  --font-code-sm: "JetBrains Mono", monospace;
+  --font-label-caps: "JetBrains Mono", monospace;
+
+  --color-background: #0A0B14;
+  --color-surface: #0e1417;
+  --color-primary: #a8e8ff;
+  --color-primary-container: #00d4ff;
+  --color-secondary: #d2bbff;
+  --color-secondary-container: #6001d1;
+  --color-tertiary: #ffd9a1;
+  --color-on-surface: #dde3e7;
+  --color-on-surface-variant: #bbc9cf;
+  --color-outline: #859398;
+  --color-outline-variant: #3c494e;
+  --color-error: #ffb4ab;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-on-surface font-body-md antialiased;
+  }
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 212, 255, 0.1);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(255, 255, 255, 0.05);
+  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.glass:hover {
+  border: 1px solid rgba(0, 212, 255, 0.5);
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 10px 40px rgba(0, 212, 255, 0.15), 0 0 20px rgba(0, 212, 255, 0.1);
+}
+
+.terminal-scroll {
+  mask-image: linear-gradient(to bottom, transparent, black 15%, black 85%, transparent);
+}

@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment variables - NEVER COMMIT THIS
+.env
+.env.local
+.env.production
+
+# Hardhat build artifacts
+artifacts/
+cache/
+
+# Coverage reports
+coverage/
+coverage.json
+
+# TypeChain artifacts
+typechain/
+typechain-types/
+
+# Misc
+.DS_Store
+*.log

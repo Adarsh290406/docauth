@@ -1,0 +1,22 @@
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : 18 April 2026 14:58:45
+   Source : E:\web3\
+     Dest : E:\web3_addons\
+
+    Files : *.*
+	    
+ Exc Dirs : node_modules
+	    artifacts
+	    cache
+	    .next
+	    dist
+	    build
+	    
+  Options : *.* /V /TEE /S /E /DCOPY:DA /COPY:DAT /NP /MT:8 /R:1000000 /W:30 
+
+------------------------------------------------------------------------------
+
