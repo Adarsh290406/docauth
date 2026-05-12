@@ -22,7 +22,7 @@ In an era of deepfakes and document forgery, DocAuth provides a "Source of Truth
 
 ## 📦 Project Structure
 - `/blockchain`: Hardhat workspace for smart contracts and tests.
-- `/frontend`: Vite + React DApp with Tailwind v4.
+- `/frontend`: Unified Vite + React DApp with integrated premium landing page and Tailwind v4.
 
 ## 🏁 Getting Started
 

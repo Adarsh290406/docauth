@@ -37,6 +37,8 @@
   --color-outline: #859398;
   --color-outline-variant: #3c494e;
   --color-error: #ffb4ab;
+  --color-surface-container-lowest: #05070a;
+  --color-surface-container-low: #0c0e14;
 }
 
 @layer base {
@@ -80,7 +82,7 @@
   }
 
   .glass:hover {
-    border: 1px solid rgba(0, 212, 255, 0.5s);
+    border: 1px solid rgba(0, 212, 255, 0.5);
     background: rgba(255, 255, 255, 0.05);
     box-shadow: 0 10px 40px rgba(0, 212, 255, 0.15), 0 0 20px rgba(0, 212, 255, 0.1);
   }

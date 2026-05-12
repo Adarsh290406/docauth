@@ -1,4 +1,3 @@
-import React from 'react';
 import LandingNavbar from './landing/LandingNavbar';
 import Hero from './landing/Hero';
 import ProtocolPipeline from './landing/ProtocolPipeline';
